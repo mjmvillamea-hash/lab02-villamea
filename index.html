@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StudyNest</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fcf8fc;
+            font-family: Arial, sans-serif;
+        }
+
+        .custom-navbar {
+            background-color: #b58ab9;
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #f4e5f5 !important;
+        }
+
+        .hero-section {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero-section h1 {
+            color: #80618a;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero-section p {
+            color: #756b78;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .btn-primary {
+            background-color: #b58ab9;
+            border-color: #b58ab9;
+            padding: 10px 24px;
+        }
+
+        .btn-primary:hover {
+            background-color: #966d9b;
+            border-color: #966d9b;
+        }
+
+        .cards-section {
+            padding: 20px 0 70px;
+        }
+
+        .section-title {
+            color: #80618a;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .card {
+            border: 1px solid #eaddeb;
+            border-radius: 10px;
+            height: 100%;
+        }
+
+        .card-title {
+            color: #80618a;
+            font-weight: 600;
+        }
+
+        .card-text {
+            color: #756b78;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #f1e7f2;
+            color: #80618a;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">StudyNest</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <h1>Make Studying More Organized</h1>
+            <p>A simple space to organize your notes, review lessons, and keep track of your study progress.</p>
+            <a href="#features" class="btn btn-primary">Get Started</a>
+        </div>
+    </section>
+
+    <section class="cards-section" id="features">
+        <div class="container">
+            <h2 class="section-title">Explore StudyNest</h2>
+
+            <div class="row g-3">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Study Notes</h5>
+                            <p class="card-text">Keep your notes organized by subject so you can easily find important information when reviewing.</p>
+                            <a href="#" class="btn btn-primary">View Notes</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Review List</h5>
+                            <p class="card-text">List the topics you need to study again and keep track of lessons that need more practice.</p>
+                            <a href="#" class="btn btn-primary">View List</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Study Records</h5>
+                            <p class="card-text">Keep a record of completed lessons and see how much you have accomplished each week.</p>
+                            <a href="#" class="btn btn-primary">View Records</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p class="mb-0">CIT 511 - Group 4 | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
