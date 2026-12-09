@@ -1,0 +1,135 @@
+body {
+    background-color: #fbf6fc !important;
+    font-family: "Trebuchet MS", Arial, sans-serif !important;
+    color: #5f5067;
+}
+
+.custom-navbar {
+    background: linear-gradient(90deg, #9666a5, #bd91c8) !important;
+    padding: 14px 0;
+    box-shadow: 0 3px 12px rgba(85, 50, 100, 0.15);
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #f5dff9 !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #f3e5f7, #fdf7fd);
+    padding: 90px 20px !important;
+}
+
+.hero-section h1 {
+    color: #81528f !important;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.hero-section p {
+    color: #74657b !important;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.btn-primary {
+    background-color: #9866a8 !important;
+    border: 1px solid #9866a8 !important;
+    border-radius: 25px;
+    padding: 11px 28px !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #754884 !important;
+    border-color: #754884 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(117, 72, 132, 0.25);
+}
+
+.about-section {
+    background-color: #f0e5f3 !important;
+    border-top: 1px solid #e7d5eb;
+    border-bottom: 1px solid #e7d5eb;
+}
+
+.about-section p {
+    color: #6f6075 !important;
+    line-height: 1.9;
+}
+
+.section-title {
+    color: #81528f !important;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+}
+
+.cards-section {
+    padding: 65px 0 80px !important;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e8d8ed !important;
+    border-top: 4px solid #b58ab9 !important;
+    border-radius: 14px !important;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(100, 70, 110, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 24px rgba(128, 85, 145, 0.18);
+}
+
+.card-title {
+    color: #81528f !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #756b78 !important;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #e9d9ed !important;
+    color: #765080 !important;
+    padding: 22px !important;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 65px 20px !important;
+    }
+
+    .hero-section h1 {
+        font-size: 29px;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+}
